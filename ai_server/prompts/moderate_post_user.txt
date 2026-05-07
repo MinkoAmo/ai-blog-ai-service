@@ -1,0 +1,6 @@
+Moderate the following blog post.
+
+Title: {{ title }}
+
+Content:
+{{ content }}

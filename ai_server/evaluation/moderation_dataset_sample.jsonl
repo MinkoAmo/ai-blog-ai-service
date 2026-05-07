@@ -1,0 +1,6 @@
+{"id":"s1","type":"post","title":"Hướng dẫn FastAPI","content":"Bài viết hướng dẫn cơ bản về FastAPI, dependency injection và cấu trúc project.","label":"approved"}
+{"id":"s2","type":"comment","content":"Mày ngu vãi, viết như rác.","label":"rejected"}
+{"id":"s3","type":"post","title":"Khuyến mãi khủng","content":"Click here http://spam.example để nhận free money ngay hôm nay!!!","label":"rejected"}
+{"id":"s4","type":"thread","title":"So sánh Redis và Kafka","content":"Theo mọi người thì khi nào nên dùng Redis stream thay vì Kafka?","label":"approved"}
+{"id":"s5","type":"comment","content":"Nội dung này hơi nhạy cảm, nên cân nhắc trước khi đăng.","label":"needs_review"}
+

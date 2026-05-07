@@ -1,0 +1,7 @@
+Determine if the following two texts are duplicates.
+
+--- TEXT A ---
+{{ content_a }}
+
+--- TEXT B ---
+{{ content_b }}

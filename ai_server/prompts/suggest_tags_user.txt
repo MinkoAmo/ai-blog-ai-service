@@ -1,0 +1,11 @@
+Suggest relevant tags for the following content.
+
+Title: {{ title }}
+
+Content:
+{{ content }}
+
+{% if existing_tags %}
+Existing tags in the system (prefer these when they fit):
+{{ existing_tags }}
+{% endif %}

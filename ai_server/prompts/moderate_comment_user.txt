@@ -1,0 +1,4 @@
+Moderate the following comment.
+
+Comment:
+{{ content }}
